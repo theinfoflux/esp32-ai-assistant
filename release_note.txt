@@ -1,0 +1,81 @@
+📌 Buy on Aliexpress:
+🔗ESP32: https://s.click.aliexpress.com/e/_c34ZpLSn
+🔗ESP32: https://s.click.aliexpress.com/e/_c3QtQwEF
+🔗OLED (0.96”): https://s.click.aliexpress.com/e/_c3o9aHh9
+🔗OLED (1.3”): https://s.click.aliexpress.com/e/_c4mlFCRV
+🔗MAX98357A: https://s.click.aliexpress.com/e/_c2yTwNH5
+🔗MAX98357A: https://s.click.aliexpress.com/e/_c3UKZH0j
+🔗Speaker: https://s.click.aliexpress.com/e/_c40O5o39
+🔗Speaker: https://s.click.aliexpress.com/e/_c43JOzL1
+🔗INMP441 Microphone: https://s.click.aliexpress.com/e/_c3x6YpUb
+🔗INMP441 Microphone: https://s.click.aliexpress.com/e/_c3Dw9sRd
+🔗TP4056: https://s.click.aliexpress.com/e/_c3JpJlzp
+🔗TP4056: https://s.click.aliexpress.com/e/_c3PtJCcj
+🔗3.7V LiPo Battery: https://s.click.aliexpress.com/e/_c4b7gIrD
+🔗3.7V LiPo Battery: https://s.click.aliexpress.com/e/_c4kx6dA7
+🔗Mini Booster: https://s.click.aliexpress.com/e/_c2vTAiWX
+🔗Mini Booster: https://s.click.aliexpress.com/e/_c3L9SE1z
+🔗Switch: https://s.click.aliexpress.com/e/_c3rgXX5D
+🔗Switch: https://s.click.aliexpress.com/e/_c436dMCF
+🔗Wires AWG30: https://s.click.aliexpress.com/e/_c4lLoBK7
+🔗Wires 8 Color: https://s.click.aliexpress.com/e/_c3v1uxtv
+🔗PCB: https://s.click.aliexpress.com/e/_c3LuheAn
+
+📌 Buy on Amazon:
+🔗ESP32: https://s.click.aliexpress.com/e/_c34ZpLSn
+🔗ESP32: https://s.click.aliexpress.com/e/_c3QtQwEF
+🔗OLED (0.96”): https://amzn.to/4sCmB76
+🔗OLED (1.3”): https://amzn.to/4rTAe0p
+🔗INMP441 Microphone: https://amzn.to/4d49OUn
+🔗INMP441 Microphone: https://amzn.to/4n7L025
+🔗MAX98357A: https://amzn.to/4svbYCZ
+🔗Speaker: https://amzn.to/4d3xMii
+🔗Speaker: https://amzn.to/42MwuU8
+🔗TP4056: https://amzn.to/47gsEFF
+🔗3.7V LiPo Battery: https://amzn.to/4v3rZ4K
+🔗Mini Booster: https://amzn.to/4dCZbcP
+🔗Switch: https://amzn.to/4dAXZXu
+🔗Wires 8 Color: https://amzn.to/4dFB7Gi
+🔗PCB: https://amzn.to/47Z0lM3
+
+📌 Amazon Finds & Tools We Recommend
+🛒 https://c8ke.com/yellowpurple
+
+3.9.9：
+* support ESP32-P4 USB download
+* add help button(tool update & online doc)
+* support ESP32-P4 flash size>16MB
+* add md5 check status show
+
+3.9.8：
+* add UI to support flash & efuse read
+* support ESP32-C5 / ESP32-C61
+
+3.9.7：
+* support ESP32-P4
+* update UI display icon
+* Fix bug: icon stuck after long-term use
+
+3.9.6：
+* support ESP32/ESP32H2/ESP32C6/ESP32C2/ESP32S2 secure boot version2 and flash encryption
+* config DUT number in multiconfig file ,up to 20pcs
+* update secure config file, see docs in detail
+
+3.9.5：
+* support esp32-h2
+* support erase button disable
+* fix some bugs
+
+3.9.4：
+* support esp32-c6
+* support esp32-c3/esp32-s3 flash encrytion
+* add xmc flash fix
+* support dut count in factory mode
+
+3.9.3:
+* support esp32-c2
+* update finish UI show
+
+3.9.2:
+* fix configure file error
+* update autostart process
